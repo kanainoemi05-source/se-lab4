@@ -1,0 +1,11 @@
+GT4500,2,1,5,0
+TORPEDO,SINGLE #tries to fire the primary one -> failure
+TORPEDO,SINGLE #tries to fire the second one -> success
+TORPEDO,SINGLE #tries to fire the primary one -> failure
+TORPEDO,SINGLE #tries to fire the second one -> success
+TORPEDO,ALL #fires the second one -> success
+TORPEDO,ALL #fires the second one -> success
+TORPEDO,SINGLE #tries to fire the primary one -> failure
+TORPEDO,SINGLE #tries to fire the second one -> success
+TORPEDO,SINGLE #tries to fire the primary one -> fail
+TORPEDO,ALL #tries to fire but the primary one fails, and the second one is empty
